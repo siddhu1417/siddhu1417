@@ -47,10 +47,6 @@ I'm a Computer Science student focused on AI and machine learning. I build class
   <img src="https://streak-stats.demolab.com?user=siddhu1417&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhu1417&theme=tokyo-night&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity" />
-</p>
-
 ## 📫 Connect
 
 Thanks for visiting. If you're working on something in AI or ML, I'd like to hear about it.
