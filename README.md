@@ -38,7 +38,7 @@ I'm a Computer Science student focused on AI and machine learning. I build class
 
 <table align="center">
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=siddhu1417&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=siddhu1417&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" /></td>
     <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhu1417&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /></td>
   </tr>
 </table>
