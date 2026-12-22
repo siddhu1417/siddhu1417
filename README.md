@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1e3a8a&height=220&section=header&text=Siddhivinayak%20Patil&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20%26%20ML%20engineer&descAlignY=58&descSize=20&descColor=e2e8f0&animation=fadeIn" alt="Header" width="100%" />
+<img src="banner.svg" alt="Header" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=93C5FD&background=0F172A&center=true&vCenter=true&width=700&height=50&lines=Python+developer+building+ML+systems;Turning+messy+data+into+decisions;Learning+deep+learning+and+computer+vision" alt="Typing introduction" />
 
@@ -55,4 +55,4 @@ I'm a Computer Science student focused on AI and machine learning. I build class
 
 Thanks for visiting. If you're working on something in AI or ML, I'd like to hear about it.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1e3a8a&height=120&section=footer" alt="Footer" width="100%" />
+<img src="footer.svg" alt="Footer" width="100%" />
